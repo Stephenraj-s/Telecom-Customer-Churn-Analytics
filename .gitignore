@@ -1,0 +1,17 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets and environment variables
+.env
+.env.*
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+.DS_Store

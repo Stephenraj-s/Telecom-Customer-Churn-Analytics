@@ -221,3 +221,20 @@ The project follows an end-to-end data analytics and machine learning workflow.
 ## 12. Project Structure
 
 The complete project folder structure will be updated after integrating all project files, including Power BI dashboards and Azure Databricks notebooks.
+
+
+
+## Live Deployment
+
+The Telecom Customer Churn Prediction API is deployed on Render Cloud.
+
+- **Live API:** https://telecom-customer-churn-analytics-uxhi.onrender.com
+- **API Documentation:** https://telecom-customer-churn-analytics-uxhi.onrender.com/docs
+- **Health Check:** https://telecom-customer-churn-analytics-uxhi.onrender.com/health
+
+### Deployment Features
+- Cloud-hosted FastAPI application
+- Machine Learning model loaded successfully
+- Real-time customer churn prediction
+- Churn probability and risk category
+- REST API testing through Swagger UI
